@@ -74,3 +74,7 @@ No. The planner instructions say to use only the user's supplied tasks, dates an
 The official Product Hunt help page was checked again today: logo recommended at **240×240 px** (JPG, PNG or GIF, up to 2 MB), gallery images recommended at **1270×760 px**, with at least one image required and three or more listed as a recommended enhancement. [Official Product Hunt guide](https://help.producthunt.com/en/articles/17834537-4-build-your-product-page).
 
 The three gallery masters and logo are present as SVGs in the repository, but they are **not yet upload-ready**: raster exports (PNG/JPG) and a final visual inspection are still required. This launch remains unpublished.
+
+## Demo render check — 27 November 2026
+
+A live browser check of the rendered README confirmed that all three SVG gallery samples are visibly displayed in the README itself. Direct GitHub SVG code-viewer pages may show the source view rather than the diagram; that is not a broken image in the README. The Product Hunt gallery still needs PNG/JPG exports and inspection before upload.
