@@ -68,3 +68,9 @@ No. The planner instructions say to use only the user's supplied tasks, dates an
 - Do not claim users, downloads, retention, ratings or revenue without evidence.
 - Do not claim the tool is scientifically validated; the research references support example content, not product efficacy.
 - Do not ask for upvotes or incentives in exchange for votes.
+
+## Asset audit — 27 November 2026
+
+The official Product Hunt help page was checked again today: logo recommended at **240×240 px** (JPG, PNG or GIF, up to 2 MB), gallery images recommended at **1270×760 px**, with at least one image required and three or more listed as a recommended enhancement. [Official Product Hunt guide](https://help.producthunt.com/en/articles/17834537-4-build-your-product-page).
+
+The three gallery masters and logo are present as SVGs in the repository, but they are **not yet upload-ready**: raster exports (PNG/JPG) and a final visual inspection are still required. This launch remains unpublished.
