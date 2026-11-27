@@ -28,6 +28,23 @@ The learning-science content in these examples is based on [Roediger & Karpicke 
 
 **Try it and leave feedback:** [Open a GitHub feedback issue](https://github.com/kkkkkkkaro-cyber/visual-study-codes/issues/2).
 
+## Quick start / 快速开始
+
+**Claude Code**
+```bash
+git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes ~/.claude/skills/visual-study-codes
+```
+
+**Codex**
+```bash
+mkdir -p ~/.agents/skills
+git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes ~/.agents/skills/visual-study-codes
+```
+
+Restart your assistant if the Skill is not detected, then try `/sketchnotes retrieval practice`. For Claude app (web/desktop), use the ZIP installation steps below.
+
+**ChatGPT:** Copy the **ChatGPT master instructions** from [CHATGPT.md](CHATGPT.md) into a conversation first; ChatGPT does not automatically load the GitHub Skill.
+
 
 ## Install / 安装
 
