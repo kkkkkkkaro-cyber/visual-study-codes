@@ -58,3 +58,16 @@ Sources:
 4. Do not send unsolicited DMs.
 5. Keep the project free in communities whose rules prohibit commercial promotion.
 6. Log each post URL, date, clicks/traffic if available, replies, installs and follow-up actions.
+
+
+## Fresh rule check — 27 November 2026
+
+No external promotion has been sent during this check.
+
+- **r/LLMDevs:** The official 20 August 2025 moderator announcement says free open-source projects may be shared without prior approval; commercial promotion and disguised advertising are prohibited. Re-read the live sidebar before posting. [Rule announcement](https://www.reddit.com/r/LLMDevs/comments/1mvuw5x/community_rule_update_clarifying_our/)
+- **r/AI_Agents:** Recent community rule mirrors report a weekly Project Display thread and link-placement restrictions; this is a candidate only, not a verified permission to post today. Re-check the live rules and thread before any post.
+- **r/ChatGPTCoding:** Recent removals confirm standalone self-promotion is directed to the weekly self-promotion thread; use only that thread, and disclose affiliation. [Example weekly thread](https://www.reddit.com/r/ChatGPTCoding/comments/1wy2qk8/weekly_self_promotion_thread/)
+- **r/coolgithubprojects:** A possible GitHub-hosted project audience, but the current official sidebar/rules were not verified in this check; do not post until checked.
+- **r/opensource:** Avoid. October 2026 reporting indicates the subreddit has barred AI-related projects, including projects intended for AI; this project is directly in that category. [Coverage](https://www.theregister.com/software/2026/10/26/reddits-r/opensource-bans-ai-slop-and-quite-a-few-humans-for-good-measure/)
+
+**Blocked action:** The previously approved r/LLMDevs post is still not submitted because the browser profile has no Reddit sign-in saved. The owner must sign in to Reddit in the TinyFish profile before the post can be submitted. No posts or DMs were sent.
