@@ -78,3 +78,10 @@ The three gallery masters and logo are present as SVGs in the repository, but th
 ## Demo render check — 27 November 2026
 
 A live browser check of the rendered README confirmed that all three SVG gallery samples are visibly displayed in the README itself. Direct GitHub SVG code-viewer pages may show the source view rather than the diagram; that is not a broken image in the README. The Product Hunt gallery still needs PNG/JPG exports and inspection before upload.
+
+
+## Documentation compatibility check — 4 December 2026
+
+OpenAI's current [Skills in ChatGPT guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) now documents native Skill upload for eligible Business, Enterprise, Healthcare and Edu workspaces, subject to workspace permissions and availability. The README and `CHATGPT.md` have been updated to distinguish this route from the prompt-based adaptation available to accounts without Skills upload access. The Product Hunt FAQ now reflects the same distinction.
+
+The repository remains MIT-licensed and free. The Product Hunt page is still a draft. The three gallery masters are SVG files at 1270×760 and the logo master is SVG at 240×240; the official Product Hunt uploader currently specifies JPG, PNG or GIF for the logo and image uploads. Raster exports and final inspection remain outstanding. See the [official Product Hunt page guide](https://help.producthunt.com/en/articles/17834537-4-build-your-product-page).
