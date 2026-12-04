@@ -43,65 +43,12 @@ git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes ~/.agents/skill
 
 Restart your assistant if the Skill is not detected, then try `/sketchnotes retrieval practice`. For Claude app (web/desktop), use the ZIP installation steps below.
 
-**ChatGPT:** Copy the **ChatGPT master instructions** from [CHATGPT.md](CHATGPT.md) into a conversation first; ChatGPT does not automatically load the GitHub Skill.
+**ChatGPT:** ChatGPT supports uploaded Skills for eligible Business, Enterprise, Healthcare and Edu workspaces, subject to workspace permissions and product availability. If your account has **Plugins → Skills → Add → Upload from your computer**, download this repository as a ZIP and upload it. See the [official OpenAI Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
+**For accounts without Skills upload access:** copy the **ChatGPT master instructions** from [CHATGPT.md](CHATGPT.md) into a new conversation, then enter a code such as `/flowchart how photosynthesis works`. ChatGPT does not automatically load a GitHub `SKILL.md` just because the repository exists.
 
-## Install / 安装
+**中文说明：** 符合条件的 Business、Enterprise、Healthcare 和 Edu 工作区可在「插件 → 技能 → 添加 → 从电脑上传」安装 ZIP 版 Skill，具体取决于工作区权限。其他账号可复制 [CHATGPT.md](CHATGPT.md) 中的 master instructions 到新对话使用。
 
-### Claude
-
-**Claude app (web / desktop)**
-
-1. Click **Code → Download ZIP**, unzip, then re-zip the folder so that `SKILL.md` sits inside a `visual-study-codes` folder.
-2. In Claude settings, open **Skills** and upload the ZIP.
-
-**Claude Code**
-
-```bash
-git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes ~/.claude/skills/visual-study-codes
-```
-
-### OpenAI Codex
-
-Codex uses the same root-level `SKILL.md`. The skill instructions and all 16 visual codes are shared; no separate implementation is needed.
-
-**Install for your user (available across projects)**
-
-```bash
-mkdir -p ~/.agents/skills
-git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes ~/.agents/skills/visual-study-codes
-```
-
-**Install for one project (available in that project)**
-
-Run this from your project root:
-
-```bash
-mkdir -p .agents/skills
-git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes .agents/skills/visual-study-codes
-```
-
-Codex discovers skills from these locations. If the skill does not appear, restart Codex. You can explicitly invoke it with `$visual-study-codes` in Codex CLI/IDE, or use `/skills` to inspect available skills. You can also describe the visual you want and let the skill's description help Codex select it.
-
-See the [official Codex Skills documentation](https://developers.openai.com/codex/skills/) for current discovery and installation details.
-
-### ChatGPT
-
-**ChatGPT does not automatically install or load a GitHub `SKILL.md` as a native Skill.** Use the ChatGPT adaptation guide to set up the same 16 visual codes in a conversation, or add the instructions to a custom GPT.
-
-**Quick start**
-
-1. Open [CHATGPT.md](CHATGPT.md).
-2. Copy the section titled **ChatGPT master instructions** into a new ChatGPT conversation.
-3. After ChatGPT receives the instructions, enter a command such as:
-   - `/flowchart how photosynthesis works`
-   - `/timeline the history of Korean baseball`
-   - `/sketchnotes` followed by your notes or an article
-4. For repeated use, add the master instructions to the **Instructions** field when configuring a custom GPT (if custom GPT creation is available to you).
-
-This is a prompt-based adaptation, not a one-click native Skill installation. The visual codes and design rules are adapted from the shared project instructions; ChatGPT chooses an appropriate output format based on the tools available in the conversation.
-
-**中文说明：** ChatGPT 目前不会因为仓库里有 `SKILL.md` 就自动加载它。请打开 [CHATGPT.md](CHATGPT.md)，复制其中的 **ChatGPT master instructions** 到新对话，然后像平时一样输入 16 个代码。若希望重复使用，可以把指令放进自定义 GPT 的 Instructions 中（如果你的账号支持创建自定义 GPT）。
 
 ## Usage / 用法
 
