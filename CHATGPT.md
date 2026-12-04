@@ -4,15 +4,19 @@ This guide adapts the 16 Visual Study Codes for use in ChatGPT. It does not chan
 
 ## Important
 
-ChatGPT does not automatically load this repository's `SKILL.md` just because the repository exists on GitHub. To use the codes in an ordinary ChatGPT conversation, paste the **ChatGPT master instructions** below into the conversation first, then use any of the 16 slash codes.
+ChatGPT supports uploaded Skills for eligible Business, Enterprise, Healthcare and Edu workspaces, subject to workspace permissions and product availability. If your account has **Plugins → Skills → Add → Upload from your computer**, download this repository as a ZIP and upload it. Follow the [official OpenAI Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
-For a reusable setup, you can put the same instructions into a custom GPT's Instructions field, if custom GPT creation is available on your ChatGPT plan.
+For accounts without Skills upload access, use the prompt-based adaptation below. ChatGPT does not automatically load this repository's `SKILL.md` merely because it exists on GitHub.
 
 ## Quick start
 
-1. Open `SKILL.md` in this repository.
-2. Copy the ChatGPT master instructions below into a new ChatGPT conversation (or adapt them for a custom GPT).
-3. Send a command such as `/flowchart how photosynthesis works`.
+**If Skills upload is available:** download the repository ZIP, then upload it from Plugins → Skills → Add → Upload from your computer. Review the upload scan and any workspace permissions.
+
+**Otherwise:**
+1. Copy the **ChatGPT master instructions** below into a new ChatGPT conversation.
+2. Send a command such as `/flowchart how photosynthesis works`.
+
+The prompt-based route works in an ordinary conversation and does not require native Skills access.
 
 ## ChatGPT master instructions
 
