@@ -45,7 +45,7 @@ Honest criticism is welcome. Thanks for taking a look.
 Yes. The repository is MIT-licensed and the current project is free.
 
 **Which assistants are supported?**  
-Claude and OpenAI Codex use the Skill instructions. ChatGPT users need to copy the prompt-based instructions from `CHATGPT.md`; ChatGPT does not automatically load `SKILL.md` from GitHub.
+Claude and OpenAI Codex use the Skill instructions. Eligible ChatGPT Business, Enterprise, Healthcare and Edu workspaces can upload the repository ZIP as a Skill, subject to workspace permissions. Other ChatGPT accounts can use the prompt-based instructions in `CHATGPT.md`. See [OpenAI's current Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
 **Does it generate images?**  
 The skill asks the assistant to create structured visual outputs, preferably with the visual tools available in that environment or as a self-contained HTML file. The exact rendering depends on the assistant and tools available.
