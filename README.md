@@ -41,13 +41,17 @@ mkdir -p ~/.agents/skills
 git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes ~/.agents/skills/visual-study-codes
 ```
 
-Restart your assistant if the Skill is not detected, then try `/sketchnotes retrieval practice`. For Claude app (web/desktop), use the ZIP installation steps below.
+Restart your assistant if the Skill is not detected, then try `/sketchnotes retrieval practice`.
+
+**Claude app (web/desktop):** custom Skills can be uploaded on Free, Pro, Max, Ultra, Team and Enterprise plans when code execution is enabled. Download the repository, place its files inside a folder named `visual-study-codes`, ZIP that folder (the folder itself must be at the ZIP root), then open [Claude Plugins](https://claude.ai/plugins) → Add → Upload plugin. Enable the Skill in your Skills list. Team/Enterprise admins may restrict uploads. See [Anthropic's official guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+**Claude Code:** use the clone command above; Skills are discovered from `~/.claude/skills/visual-study-codes`.
 
 **ChatGPT:** ChatGPT supports uploaded Skills for eligible Business, Enterprise, Healthcare and Edu workspaces, subject to workspace permissions and product availability. If your account has **Plugins → Skills → Add → Upload from your computer**, download this repository as a ZIP and upload it. See the [official OpenAI Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
 **For accounts without Skills upload access:** copy the **ChatGPT master instructions** from [CHATGPT.md](CHATGPT.md) into a new conversation, then enter a code such as `/flowchart how photosynthesis works`. ChatGPT does not automatically load a GitHub `SKILL.md` just because the repository exists.
 
-**中文说明：** 符合条件的 Business、Enterprise、Healthcare 和 Edu 工作区可在「插件 → 技能 → 添加 → 从电脑上传」安装 ZIP 版 Skill，具体取决于工作区权限。其他账号可复制 [CHATGPT.md](CHATGPT.md) 中的 master instructions 到新对话使用。
+**中文说明：** Claude 网页/桌面版支持在启用代码执行后上传自定义 Skill（Free、Pro、Max、Ultra、Team、Enterprise；组织管理员可能限制上传）。将仓库内容放入名为 `visual-study-codes` 的文件夹，再压缩该文件夹（文件夹必须位于 ZIP 根目录），在 [Claude Plugins](https://claude.ai/plugins) → Add → Upload plugin 上传并启用。ChatGPT 符合条件的 Business、Enterprise、Healthcare 和 Edu 工作区可上传 ZIP 版 Skill，具体取决于工作区权限；其他账号可复制 [CHATGPT.md](CHATGPT.md) 中的 master instructions 到新对话使用。
 
 
 ## Usage / 用法
