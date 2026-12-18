@@ -30,7 +30,7 @@ I built Visual Study Codes because I kept seeing the same problem: asking an AI 
 
 This project turns that into a small, reusable command system. Type a code such as `/sketchnotes`, `/flowchart`, `/roadmap`, or `/decision-matrix`, then add a topic or your own notes. There are 16 formats in total, with English and Chinese instructions.
 
-It currently works as a Skill in Claude and Codex. ChatGPT has a documented prompt-based adaptation (it is not a native one-click Skill install).
+It works as a Skill in Claude (Claude Code and Claude web/desktop custom Skill upload) and Codex. ChatGPT supports native Skill upload in eligible Business, Enterprise, Healthcare and Edu workspaces where the feature is enabled; other accounts can use the documented prompt-based adaptation.
 
 It's free and MIT-licensed. I'd especially value feedback on three things:
 1. Which visual format would you actually use more than once?
@@ -45,7 +45,7 @@ Honest criticism is welcome. Thanks for taking a look.
 Yes. The repository is MIT-licensed and the current project is free.
 
 **Which assistants are supported?**  
-Claude and OpenAI Codex use the Skill instructions. Eligible ChatGPT Business, Enterprise, Healthcare and Edu workspaces can upload the repository ZIP as a Skill, subject to workspace permissions. Other ChatGPT accounts can use the prompt-based instructions in `CHATGPT.md`. See [OpenAI's current Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+Claude Code and Codex use the Skill from their local skills directories. Claude web/desktop supports custom Skill ZIP uploads on Free, Pro, Max, Ultra, Team and Enterprise plans when code execution is enabled; organization admins may restrict this. The ZIP must contain a folder named `visual-study-codes` at its root. See [Anthropic's official guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Eligible ChatGPT Business, Enterprise, Healthcare and Edu workspaces can upload the repository ZIP as a Skill, subject to workspace permissions. Other ChatGPT accounts can use `CHATGPT.md`. See [OpenAI's Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
 **Does it generate images?**  
 The skill asks the assistant to create structured visual outputs, preferably with the visual tools available in that environment or as a self-contained HTML file. The exact rendering depends on the assistant and tools available.
