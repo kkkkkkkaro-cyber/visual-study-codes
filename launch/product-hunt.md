@@ -85,3 +85,15 @@ A live browser check of the rendered README confirmed that all three SVG gallery
 OpenAI's current [Skills in ChatGPT guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) now documents native Skill upload for eligible Business, Enterprise, Healthcare and Edu workspaces, subject to workspace permissions and availability. The README and `CHATGPT.md` have been updated to distinguish this route from the prompt-based adaptation available to accounts without Skills upload access. The Product Hunt FAQ now reflects the same distinction.
 
 The repository remains MIT-licensed and free. The Product Hunt page is still a draft. The three gallery masters are SVG files at 1270×760 and the logo master is SVG at 240×240; the official Product Hunt uploader currently specifies JPG, PNG or GIF for the logo and image uploads. Raster exports and final inspection remain outstanding. See the [official Product Hunt page guide](https://help.producthunt.com/en/articles/17834537-4-build-your-product-page).
+
+
+## Asset export — 25 December 2026
+
+PNG upload assets have now been exported from the repository SVG masters for the Product Hunt editor:
+
+- `launch-sketchnotes.png` — 1270×760
+- `launch-flowchart.png` — 1270×760
+- `launch-decision-matrix.png` — 1270×760
+- `logo.png` — 240×240
+
+The exports are available in the companion ZIP prepared for the maker: `visual-study-codes-product-hunt-png-assets.zip`. The ZIP is not committed to this repository. The Product Hunt draft is still unpublished; the maker must upload the assets, review the rendered page, verify their personal account, and submit/schedule the launch.
