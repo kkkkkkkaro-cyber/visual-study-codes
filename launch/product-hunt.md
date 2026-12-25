@@ -55,7 +55,7 @@ No. The planner instructions say to use only the user's supplied tasks, dates an
 
 ## Pre-launch checks
 
-- [ ] Export SVG masters to PNG at the required dimensions and inspect at mobile size.
+- [x] Export SVG masters to PNG at the required dimensions; verify all four PNG dimensions and visually inspect the three gallery images and logo. (25 Dec 2026; maker upload still pending)
 - [ ] Confirm the maker's Product Hunt account and profile are ready.
 - [ ] Confirm all three demo outputs render correctly in the repository.
 - [ ] Test the installation from a clean Claude/Codex environment.
