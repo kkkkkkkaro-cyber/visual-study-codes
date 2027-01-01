@@ -43,7 +43,7 @@ git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes ~/.agents/skill
 
 Restart your assistant if the Skill is not detected, then try `/sketchnotes retrieval practice`.
 
-**Claude app (web/desktop):** custom Skills can be uploaded on Free, Pro, Max, Ultra, Team and Enterprise plans when code execution is enabled. Download the repository, place its files inside a folder named `visual-study-codes`, ZIP that folder (the folder itself must be at the ZIP root), then open [Claude Plugins](https://claude.ai/plugins) → Add → Upload plugin. Enable the Skill in your Skills list. Team/Enterprise admins may restrict uploads. See [Anthropic's official guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+**Claude app (web/desktop):** custom Skills can be uploaded on Free, Pro, Max, Ultra, Team and Enterprise plans when code execution is enabled. Download the repository, place its files inside a folder named `visual-study-codes`, ZIP that folder (the folder itself must be at the ZIP root), then open [Claude Plugins](https://claude.ai/plugins) → Add → Upload plugin. If your sidebar uses the newer layout, open **Customize → Skills → + → Create skill → Upload a skill** instead. Enable the uploaded Skill in your Skills list. Team/Enterprise admins may restrict uploads. See [Anthropic's official guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 **Claude Code:** use the clone command above; Skills are discovered from `~/.claude/skills/visual-study-codes`.
 
