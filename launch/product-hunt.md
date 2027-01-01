@@ -97,3 +97,16 @@ PNG upload assets have now been exported from the repository SVG masters for the
 - `logo.png` — 240×240
 
 The exports are available in the companion ZIP prepared for the maker: `visual-study-codes-product-hunt-png-assets.zip`. The ZIP is not committed to this repository. The Product Hunt draft is still unpublished; the maker must upload the assets, review the rendered page, verify their personal account, and submit/schedule the launch.
+
+## Asset verification — 1 January 2027
+
+The four PNG exports in the maker's companion ZIP were re-opened and checked in the working environment:
+
+- `launch-sketchnotes.png` — valid PNG, 1270×760
+- `launch-flowchart.png` — valid PNG, 1270×760
+- `launch-decision-matrix.png` — valid PNG, 1270×760
+- `logo.png` — valid PNG, 240×240
+
+All three gallery images and the logo were visually inspected after extraction. The images are sample outputs, not screenshots of an interactive product session or testimonials. The ZIP remains a local maker deliverable and is not committed to the repository. The Product Hunt page has not been created or published; the maker must upload the images, check the rendered page and submit from their personal account.
+
+The Claude upload instructions in the README were also refreshed on 1 January 2027 to include the current alternative navigation path: Customize → Skills → + → Create skill → Upload a skill, while retaining the Plugins → Add → Upload plugin route shown in Anthropic's help article.
